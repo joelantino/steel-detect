@@ -1,0 +1,7 @@
+filename,status,defect_count,detections
+sample_0_crack.jpg,MINOR DEFECT,1,"[{""label"": ""surface holes"", ""confidence"": 0.391, ""bbox"": [1.89, 0.81, 637.6, 477.19], ""source"": ""DINO Audit (Recall Booster)"", ""is_unknown"": false}]"
+sample_1_rust.jpg,MINOR DEFECT,1,"[{""label"": ""patches (rust corrosion)"", ""confidence"": 0.99, ""bbox"": [110.24, 230.77, 210.02, 329.18], ""source"": ""YOLO (Verified by DINO LoRA)"", ""is_unknown"": false}]"
+sample_2_scratch.jpg,MINOR DEFECT,1,"[{""label"": ""surface holes"", ""confidence"": 0.427, ""bbox"": [1.94, 2.24, 637.64, 477.57], ""source"": ""DINO Audit (Recall Booster)"", ""is_unknown"": false}]"
+sample_3_none.jpg,MINOR DEFECT,1,"[{""label"": ""surface holes"", ""confidence"": 0.474, ""bbox"": [1.95, 1.63, 637.44, 477.17], ""source"": ""DINO Audit (Recall Booster)"", ""is_unknown"": false}]"
+sample_4_crack.jpg,MINOR DEFECT,1,"[{""label"": ""cracks"", ""confidence"": 0.451, ""bbox"": [188.78, 137.35, 556.76, 255.16], ""source"": ""DINO Audit (Recall Booster)"", ""is_unknown"": false}]"
+sample_5_rust.jpg,MINOR DEFECT,1,"[{""label"": ""patches (rust corrosion)"", ""confidence"": 0.99, ""bbox"": [155.15, 273.94, 266.87, 386.31], ""source"": ""YOLO (Verified by DINO LoRA)"", ""is_unknown"": false}]"

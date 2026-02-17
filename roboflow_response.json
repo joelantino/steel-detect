@@ -1,0 +1,102 @@
+{
+    "workspace": {
+        "name": "NEUDET",
+        "url": "neudet-kroft"
+    },
+    "project": {
+        "id": "neudet-kroft/neu-det-0gjxj",
+        "type": "object-detection",
+        "name": "NEU-DET",
+        "created": 1723727164.737,
+        "updated": 1723878144.446,
+        "images": 1799,
+        "unannotated": 0,
+        "annotation": "NEU-DET",
+        "versions": 2,
+        "public": true,
+        "license": "CC BY 4.0",
+        "splits": {
+            "valid": 360,
+            "test": 180,
+            "export": 0,
+            "train": 1259
+        },
+        "colors": {},
+        "classes": {
+            "inclusion": 0,
+            "pitted_surface": 0,
+            "rolled-in_scale": 0,
+            "scratches": 0,
+            "patches": 0,
+            "crazing": 0
+        },
+        "icon": {
+            "original": "https://source.roboflow.com/VdkLOixGYQSP7qV4rWnflnQOJZH3/PB9fdnMkZ722n2s81RDT/original.jpg",
+            "thumb": "https://source.roboflow.com/VdkLOixGYQSP7qV4rWnflnQOJZH3/PB9fdnMkZ722n2s81RDT/thumb.jpg",
+            "annotation": "https://source.roboflow.com/VdkLOixGYQSP7qV4rWnflnQOJZH3/PB9fdnMkZ722n2s81RDT/annotation-NEU-DET.png"
+        },
+        "preprocessing": {
+            "auto-orient": true,
+            "resize": {
+                "format": "Stretch to",
+                "width": 640,
+                "height": 640
+            }
+        },
+        "augmentation": {
+            "image": {
+                "versions": 3
+            },
+            "flip": {
+                "horizontal": true,
+                "vertical": false
+            },
+            "ninety": {
+                "clockwise": true,
+                "counter-clockwise": true,
+                "upside-down": false
+            }
+        }
+    },
+    "versions": [
+        {
+            "id": "neudet-kroft/neu-det-0gjxj/1",
+            "name": "2024-08-15 1:17pm",
+            "created": 1723727826.295,
+            "images": 2987,
+            "splits": {
+                "valid": 360,
+                "test": 180,
+                "train": 2447
+            },
+            "preprocessing": {
+                "auto-orient": true,
+                "resize": {
+                    "format": "Stretch to",
+                    "width": 640,
+                    "height": 640
+                }
+            },
+            "augmentation": {
+                "image": {
+                    "versions": 3
+                },
+                "rgrayscale": {
+                    "percent": 15
+                },
+                "flip": {
+                    "horizontal": true,
+                    "vertical": false
+                }
+            },
+            "exports": [
+                "coco",
+                "yolov11",
+                "yolov12",
+                "yolov5pytorch",
+                "yolov8",
+                "yolov8-obb"
+            ]
+        }
+    ]
+}

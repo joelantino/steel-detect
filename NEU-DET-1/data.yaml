@@ -1,0 +1,17 @@
+names:
+- '0'
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+nc: 6
+roboflow:
+  license: CC BY 4.0
+  project: neu-det-0gjxj
+  url: https://universe.roboflow.com/neudet-kroft/neu-det-0gjxj/dataset/1
+  version: 1
+  workspace: neudet-kroft
+test: ../test/images
+train: ../train/images
+val: ../valid/images
