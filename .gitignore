@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Dataset
+NEU-DET-1/
+dataset/
+test_images/
+
+# Outputs
+runs/
+
+# Models
+*.pt
+*.pth
+
+# Cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
